@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lingxi Chen's personal portfolio in mathematics, science, soccer, music, Latin, and student leadership.">
+  <meta name="theme-color" content="#f8fafc">
+  <title>Lingxi Chen — Personal Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { ink: '#0f172a', navy: '#1e3a8a', paper: '#f8fafc' },
+          boxShadow: { soft: '0 22px 60px -38px rgba(15, 23, 42, .35)' },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            serif: ['Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      background:
+        radial-gradient(circle at 90% 4%, rgba(59, 130, 246, .08), transparent 28rem),
+        #f8fafc;
+    }
+    ::selection { color: #fff; background: #1e3a8a; }
+    section { scroll-margin-top: 6.5rem; }
+    .eyebrow { letter-spacing: .18em; }
+    .nav-link[aria-current="true"] { color: #1e3a8a; background: #eff6ff; }
+    .timeline-item { position: relative; padding-left: 2.1rem; }
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: .28rem;
+      top: .42rem;
+      width: .58rem;
+      height: .58rem;
+      border-radius: 999px;
+      background: #2563eb;
+      box-shadow: 0 0 0 5px #dbeafe;
+    }
+    .timeline-item::after {
+      content: '';
+      position: absolute;
+      left: .55rem;
+      top: 1.3rem;
+      bottom: -2rem;
+      width: 1px;
+      background: #e2e8f0;
+    }
+    .timeline-item:last-child::after { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body class="font-sans text-ink antialiased">
+  <a href="#main-content" class="fixed left-4 top-3 z-[70] -translate-y-20 rounded-md bg-slate-900 px-4 py-2 text-sm font-semibold text-white focus:translate-y-0">Skip to content</a>
+
+  <header class="sticky top-0 z-50 border-b border-slate-200/90 bg-paper/95 backdrop-blur-xl">
+    <nav class="mx-auto flex min-h-20 max-w-7xl items-center justify-between gap-5 px-5 py-3 sm:px-8" aria-label="Primary navigation">
+      <a href="#about" class="shrink-0" aria-label="Lingxi Chen home">
+        <span class="block text-lg font-bold tracking-tight text-slate-900">Lingxi Chen</span>
+        <span class="hidden text-[11px] leading-4 text-slate-500 sm:block">8th Grade STEM Enthusiast · GA Aspire Soccer Midfielder · Creative Writer</span>
+      </a>
+      <button id="menu-button" type="button" class="grid h-10 w-10 shrink-0 place-items-center rounded-lg border border-slate-200 bg-white text-slate-800 xl:hidden" aria-expanded="false" aria-controls="site-menu" aria-label="Open navigation menu">
+        <span aria-hidden="true" class="space-y-1.5"><span class="block h-0.5 w-5 bg-current"></span><span class="block h-0.5 w-5 bg-current"></span><span class="block h-0.5 w-5 bg-current"></span></span>
+      </button>
+      <div id="site-menu" class="absolute left-0 right-0 top-full hidden border-b border-slate-200 bg-white px-5 py-3 shadow-lg xl:static xl:flex xl:items-center xl:gap-1 xl:border-0 xl:bg-transparent xl:p-0 xl:shadow-none">
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="#about">About</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="#math">Math</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="#physics">Physics</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="#natural-sciences">Natural Sciences</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="#soccer">Soccer</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="#music-latin">Music &amp; Latin</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="#activities">Activities</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="#blog">Blog</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="about" class="relative overflow-hidden border-b border-slate-200">
+      <div aria-hidden="true" class="absolute -right-24 top-20 h-80 w-80 rounded-full border border-blue-200/60"></div>
+      <div class="relative mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:py-28">
+        <div class="grid items-center gap-12 lg:grid-cols-[1.15fr_.85fr] lg:gap-16">
+          <div class="max-w-4xl">
+            <p class="eyebrow text-xs font-bold uppercase text-blue-700">Personal Portfolio</p>
+            <h1 class="mt-5 font-serif text-5xl font-semibold leading-none tracking-[-.04em] text-slate-900 sm:text-7xl lg:text-8xl">Lingxi Chen</h1>
+            <p class="mt-7 max-w-3xl text-lg font-medium leading-8 text-slate-700 sm:text-xl">8th Grade STEM Enthusiast <span class="text-slate-300">·</span> GA Aspire Soccer Midfielder <span class="text-slate-300">·</span> Creative Writer</p>
+            <p class="mt-9 max-w-3xl border-l-2 border-blue-700 pl-6 text-base leading-8 text-slate-600 sm:text-lg">Hi, I’m Lingxi Chen. I’m an eighth grader who loves STEM, competitive sports, and music. My main focus areas are competition math and physics and playing midfield for Western Washington Surf GA Aspire, but I enjoy all forms of learning. Thanks for stopping by to explore my profile.</p>
+          </div>
+          <figure class="relative mx-auto w-full max-w-sm lg:mx-0 lg:ml-auto lg:max-w-md">
+            <div aria-hidden="true" class="absolute -bottom-4 -right-4 h-full w-full rounded-[2rem] border border-blue-200 bg-blue-100/40"></div>
+            <div class="relative aspect-[4/5] overflow-hidden rounded-[2rem] border-4 border-white bg-white shadow-[0_30px_80px_-35px_rgba(15,23,42,.55)] ring-1 ring-slate-200">
+              <img src="assets/lingxi-hero-original.jpg" alt="Lingxi Chen standing in front of a river, bridge, and hills" class="h-full w-full origin-bottom scale-[1.45] object-cover object-center" width="1707" height="1280" fetchpriority="high">
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="math" class="py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="mb-12 max-w-3xl">
+          <p class="eyebrow text-xs font-bold uppercase text-blue-700">Mathematics</p>
+          <h2 class="mt-4 font-serif text-4xl font-semibold tracking-tight sm:text-6xl">Math Beyond the Classroom</h2>
+          <p class="mt-6 text-base font-normal leading-8 text-slate-600 sm:text-lg">I spend a lot of time every day working through competition math and proof-based Olympiad problems, along with exploring calculus. What keeps me hooked is the process of sitting with a completely unfamiliar question and slowly finding a way to solve the problem through reason and logic. I also participate in the Mirzakhani Circle each month, where I get to talk through tricky problems with other students who enjoy math just as much as I do.</p>
+        </div>
+
+        <figure class="mb-12 overflow-hidden rounded-[2rem] border-4 border-white bg-white shadow-[0_28px_70px_-38px_rgba(15,23,42,.5)] ring-1 ring-slate-200">
+          <div class="aspect-[4/3] overflow-hidden sm:aspect-[16/7]">
+            <img src="assets/mmaths-profile.jpeg" alt="Lingxi Chen wearing an MMaths medal in front of the University of Washington fountain" class="h-full w-full object-cover object-center sm:object-[center_60%]" width="1707" height="1280" loading="lazy">
+          </div>
+        </figure>
+
+        <div class="grid gap-6 lg:grid-cols-[1.15fr_.85fr]">
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft sm:p-9">
+            <h3 class="font-serif text-2xl font-semibold">Academic timeline</h3>
+            <div class="mt-8 space-y-10">
+              <div class="timeline-item">
+                <span class="rounded-full bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-800">Grades 2–4</span>
+                <ul class="mt-4 space-y-2 text-sm leading-7 text-slate-600">
+                  <li>Finished Algebra 1 during Grades 2–3</li>
+                  <li>Learned high-school geometry and some trigonometry during Grades 2–4</li>
+                </ul>
+              </div>
+              <div class="timeline-item">
+                <span class="rounded-full bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-800">Grade 4</span>
+                <ul class="mt-4 space-y-2 text-sm leading-7 text-slate-600">
+                  <li><strong class="text-slate-900">Math Is Cool:</strong> 4th Place Individual; 1st Place Team</li>
+                  <li><strong class="text-slate-900">Math Kangaroo:</strong> 93/96</li>
+                  <li><strong class="text-slate-900">AMC 8:</strong> Achievement Roll</li>
+                </ul>
+              </div>
+              <div class="timeline-item">
+                <span class="rounded-full bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-800">Grade 5</span>
+                <ul class="mt-4 space-y-2 text-sm leading-7 text-slate-600">
+                  <li><strong class="text-slate-900">WSMA Math Bowl:</strong> 1st Place Team</li>
+                  <li><strong class="text-slate-900">AMC 8:</strong> Achievement Roll</li>
+                </ul>
+              </div>
+              <div class="timeline-item">
+                <span class="rounded-full bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-800">Grade 6</span>
+                <ul class="mt-4 space-y-2 text-sm leading-7 text-slate-600">
+                  <li><strong class="text-slate-900">MATHCOUNTS:</strong> Washington State Qualifier</li>
+                  <li><strong class="text-slate-900">UW Math Olympiad:</strong> 3rd Prize</li>
+                  <li><strong class="text-slate-900">AMC 8:</strong> Distinguished Honor Roll (24/25)</li>
+                </ul>
+              </div>
+              <div class="timeline-item">
+                <span class="rounded-full bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-800">Grade 7</span>
+                <ul class="mt-4 space-y-2 text-sm leading-7 text-slate-600">
+                  <li><strong class="text-slate-900">MATHCOUNTS:</strong> Washington State Qualifier (2x State Qualifier)</li>
+                  <li><strong class="text-slate-900">UW Math Olympiad:</strong> 1st Prize with a Perfect Score</li>
+                  <li><strong class="text-slate-900">AMC 10A:</strong> 103.5, 1.5 points from the AIME qualification cutoff</li>
+                  <li>Studied AP Calculus BC with Dr. Tang</li>
+                </ul>
+              </div>
+              <div class="timeline-item">
+                <span class="rounded-full bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-800">Grade 8 / 2026–2027</span>
+                <ul class="mt-4 space-y-2 text-sm leading-7 text-slate-600">
+                  <li><strong class="text-slate-900">AMC 10:</strong> AIME Qualifier</li>
+                  <li><strong class="text-slate-900">MMaths:</strong> 3rd Place Team; 11th Place Individual</li>
+                  <li>Member of Trailblazers – Mirzakhani High School Circle</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <div class="space-y-6">
+            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft sm:p-8">
+              <p class="text-xs font-bold uppercase tracking-[.16em] text-blue-700">Independent Reading</p>
+              <h3 class="mt-3 font-serif text-2xl font-semibold">Books I enjoy</h3>
+              <ul class="mt-6 space-y-4 text-sm leading-6 text-slate-600">
+                <li><cite class="font-semibold text-slate-900">Mathematics: From the Birth of Numbers</cite><br>Jan Gullberg</li>
+                <li><cite class="font-semibold text-slate-900">Infinite Powers</cite><br>Steven Strogatz</li>
+                <li><cite class="font-semibold text-slate-900">One, Two, Three… Infinity</cite><br>George Gamow</li>
+                <li><cite class="font-semibold text-slate-900">In Pursuit of the Unknown: 17 Equations That Changed the World</cite><br>Ian Stewart</li>
+                <li><cite class="font-semibold text-slate-900">The Math Book</cite><br>Clifford A. Pickover</li>
+              </ul>
+              <p class="mt-6 border-t border-slate-100 pt-5 text-sm leading-7 text-slate-600">I also enjoy attending mathematics lectures.</p>
+            </article>
+            <article class="rounded-2xl border border-blue-200 bg-blue-50/70 p-6 shadow-soft sm:p-8">
+              <p class="text-xs font-bold uppercase tracking-[.16em] text-blue-700">Materials I’ve Used</p>
+              <ul class="mt-6 space-y-3 text-sm leading-6 text-slate-600">
+                <li>AwesomeMath 105</li>
+                <li>AwesomeMath 106</li>
+                <li>AwesomeMath 112</li>
+                <li>AoPS <cite>Introduction to Number Theory</cite></li>
+                <li>AoPS <cite>Introduction to Algebra</cite></li>
+                <li>AoPS <cite>Introduction to Counting &amp; Probability</cite></li>
+                <li>AoPS <cite>Introduction to Geometry</cite></li>
+                <li>AoPS <cite>Intermediate Algebra</cite></li>
+                <li>AoPS <cite>Intermediate Counting &amp; Probability</cite></li>
+                <li>AoPS <cite>Precalculus</cite></li>
+                <li>AoPS <cite>Volume 1: The Basics</cite></li>
+                <li>AoPS <cite>Volume 2: And Beyond</cite></li>
+                <li><cite>Precalculus with Limits: A Graphing Approach</cite> — Larson</li>
+                <li><cite>Calculus of a Single Variable</cite> — Larson and Edwards</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="physics" class="border-y border-slate-200 bg-white py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="mb-12 max-w-3xl">
+          <p class="eyebrow text-xs font-bold uppercase text-blue-700">Physics</p>
+          <h2 class="mt-4 font-serif text-4xl font-semibold tracking-tight sm:text-6xl">Testing How the World Works</h2>
+          <p class="mt-6 text-base font-normal leading-8 text-slate-600 sm:text-lg">I love seeing the math I study on paper suddenly explain how something moves in the real world. Between AP physics, independent study, and working through F=ma contest problems, my favorite part is taking a complicated mechanical setup, stripping it down to basic forces and conservation laws, and figuring out what happens next.</p>
+        </div>
+        <div class="grid gap-6 lg:grid-cols-[1.1fr_.9fr]">
+          <article class="rounded-2xl border border-slate-200 bg-paper p-6 shadow-soft sm:p-9">
+            <h3 class="font-serif text-2xl font-semibold">Coursework &amp; competitions</h3>
+            <div class="mt-8 space-y-10">
+              <div class="timeline-item"><span class="rounded-full bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-800">Grades 5–6</span><p class="mt-4 text-sm leading-7 text-slate-600">Finished AoPE Thermodynamics, Optics, Mechanics A, and Mechanics B.</p></div>
+              <div class="timeline-item"><span class="rounded-full bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-800">Grade 7</span><ul class="mt-4 space-y-2 text-sm leading-7 text-slate-600"><li>Finished Dr. Tang’s AP Physics 1 course</li><li><strong class="text-slate-900">AAPT F=ma:</strong> 10/25</li><li><strong class="text-slate-900">PhysicsBowl:</strong> 31/40</li></ul></div>
+              <div class="timeline-item"><span class="rounded-full bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-800">Grade 8 / Current</span><p class="mt-4 text-sm leading-7 text-slate-600">Currently studying with Dr. Tang in F=ma / AP Physics C: Mechanics.</p><div class="mt-4 rounded-xl border border-dashed border-slate-300 bg-white p-4 text-sm leading-6 text-slate-500"><strong class="text-slate-700">Results placeholder:</strong> Grade 8 F=ma score to be added; USAPhO qualification status pending.</div></div>
+            </div>
+          </article>
+          <div class="space-y-6">
+            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft sm:p-8">
+              <p class="text-xs font-bold uppercase tracking-[.16em] text-blue-700">Textbooks I’ve Used</p>
+              <ul class="mt-6 space-y-4 text-sm leading-6 text-slate-600">
+                <li><cite class="font-semibold text-slate-900">Physics: Principles with Applications</cite><br>Douglas C. Giancoli</li>
+                <li><cite class="font-semibold text-slate-900">College Physics</cite><br>Serway and Vuille</li>
+                <li><cite class="font-semibold text-slate-900">Physics, Volume 1</cite><br>Halliday and Resnick</li>
+                <li><cite class="font-semibold text-slate-900">Conceptual Physical Science</cite><br>Hewitt, Suchocki, and Hewitt</li>
+              </ul>
+            </article>
+            <article class="rounded-2xl border border-blue-200 bg-blue-50/70 p-6 shadow-soft sm:p-8">
+              <p class="text-xs font-bold uppercase tracking-[.16em] text-blue-700">Books I Like</p>
+              <ul class="mt-6 space-y-4 text-sm leading-6 text-slate-600">
+                <li><cite class="font-semibold text-slate-900">Thermodynamics</cite> — Enrico Fermi</li>
+                <li><cite class="font-semibold text-slate-900">Relativity: The Special and the General Theory</cite> — Albert Einstein</li>
+                <li><cite class="font-semibold text-slate-900">The Feynman Lectures on Physics</cite> — Richard P. Feynman</li>
+                <li><cite class="font-semibold text-slate-900">Chasing Carnot</cite> — Tian Chen</li>
+                <li><cite class="font-semibold text-slate-900">The Physics Book</cite> — Clifford A. Pickover</li>
+                <li><cite class="font-semibold text-slate-900">There Are Places in the World Where Rules Are Less Important Than Kindness</cite> — Carlo Rovelli</li>
+                <li><cite class="font-semibold text-slate-900">What If?</cite> and <cite class="font-semibold text-slate-900">What If? 2</cite> — Randall Munroe</li>
+                <li><cite class="font-semibold text-slate-900">How To</cite> — Randall Munroe</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="natural-sciences" class="py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="mb-12 max-w-3xl">
+          <p class="eyebrow text-xs font-bold uppercase text-blue-700">Natural Sciences</p>
+          <h2 class="mt-4 font-serif text-4xl font-semibold tracking-tight sm:text-6xl">Chemistry, Biology &amp; Science Bowl</h2>
+          <p class="mt-6 text-base font-normal leading-8 text-slate-600 sm:text-lg">Outside of math and physics, most of my science energy goes into captaining our National Science Bowl team. I love the excitement of fast-paced buzzer rounds and connecting concepts across completely different subjects in a few seconds. Alongside team practice, I'm currently taking a Chemistry Olympiad class and Honors Biology, which keeps me digging deeper into reaction mechanisms, equilibria, and cellular systems.</p>
+        </div>
+        <div class="grid gap-6 lg:grid-cols-2">
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[.16em] text-emerald-700">Chemistry</p>
+            <h3 class="mt-3 font-serif text-2xl font-semibold">Olympiad preparation</h3>
+            <p class="mt-5 text-sm leading-7 text-slate-600">Currently enrolled in the JPH Chemistry Olympiad class.</p>
+            <div class="mt-7 border-t border-slate-100 pt-6">
+              <h4 class="text-sm font-bold text-slate-900">Textbooks I’ve Used</h4>
+              <ul class="mt-4 space-y-3 text-sm leading-6 text-slate-600">
+                <li><cite>Chemistry: A Self-Teaching Guide</cite> — Post, Snyder, and Houk</li>
+                <li><cite>Chemistry</cite> — Zumdahl</li>
+                <li><cite>Chemical Principles: The Quest for Insight</cite> — Atkins, Jones, and Laverman</li>
+              </ul>
+            </div>
+            <div class="mt-7 border-t border-slate-100 pt-6">
+              <h4 class="text-sm font-bold text-slate-900">Books I Like</h4>
+              <ul class="mt-4 space-y-3 text-sm leading-6 text-slate-600">
+                <li><cite>The Elements</cite> — Theodore Gray</li>
+                <li><cite>Molecules</cite> — Theodore Gray</li>
+                <li><cite>Reactions</cite> — Theodore Gray</li>
+                <li><cite>Elementary: The Periodic Table Explained</cite> — James M. Russell</li>
+              </ul>
+            </div>
+          </article>
+          <div class="space-y-6">
+            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft sm:p-8">
+              <p class="text-xs font-bold uppercase tracking-[.16em] text-emerald-700">Biology</p>
+              <h3 class="mt-3 font-serif text-2xl font-semibold">Coursework &amp; competition</h3>
+              <p class="mt-5 text-sm leading-7 text-slate-600">Currently enrolled in Accelerate Online Academy Honors Biology.</p>
+              <p class="mt-3 text-sm leading-7 text-slate-600"><strong class="text-slate-900">2026 National Biology Bowl:</strong> Semifinalist</p>
+              <div class="mt-7 border-t border-slate-100 pt-6">
+                <h4 class="text-sm font-bold text-slate-900">Textbook I’ve Used</h4>
+                <p class="mt-4 text-sm leading-6 text-slate-600"><cite>Campbell Biology</cite>, 11th Edition, AP Edition</p>
+              </div>
+            </article>
+            <article class="rounded-2xl border border-blue-200 bg-blue-50/70 p-6 shadow-soft sm:p-8">
+              <p class="text-xs font-bold uppercase tracking-[.16em] text-blue-700">National Science Bowl</p>
+              <h3 class="mt-3 font-serif text-2xl font-semibold">BASIS Independent Bellevue</h3>
+              <div class="mt-7 grid gap-6 sm:grid-cols-2">
+                <div class="border-l border-blue-300 pl-5"><p class="text-xs font-bold text-blue-800">Grade 6</p><p class="mt-2 text-sm leading-7 text-slate-600">Team 2 top scorer at NSB regionals.</p></div>
+                <div class="border-l border-blue-300 pl-5"><p class="text-xs font-bold text-blue-800">Grade 7</p><p class="mt-2 text-sm leading-7 text-slate-600">Team 1 captain and top scorer at NSB regionals; team finished in the regional top six.</p></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="soccer" class="border-y border-blue-100 bg-blue-50/50 py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <figure class="mb-12 overflow-hidden rounded-[2rem] border-4 border-white bg-white shadow-[0_28px_70px_-38px_rgba(15,23,42,.5)] ring-1 ring-slate-200">
+          <div class="aspect-video overflow-hidden">
+            <img src="assets/celtic-cup-profile-edited.png" alt="Lingxi Chen holding a Celtic Cup finalist award on the soccer field" class="h-full w-full object-cover object-center" width="1672" height="941" loading="lazy">
+          </div>
+        </figure>
+        <div class="grid gap-12 lg:grid-cols-[.75fr_1.25fr]">
+          <div>
+            <p class="eyebrow text-xs font-bold uppercase text-blue-700">Soccer</p>
+            <h2 class="mt-4 font-serif text-4xl font-semibold tracking-tight sm:text-6xl">Competitive Club Soccer</h2>
+            <p class="mt-6 text-base font-normal leading-8 text-slate-600 sm:text-lg">Soccer has been part of my routine for over six years. As a midfielder for Western Washington Surf GA Aspire, my job is to read the game early, find space under pressure, and keep our possession connected through constant communication with my teammates.</p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="https://profile.veo.co/player/6a18d0388b83fabcb83db8e0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-800">Veo Highlights <span class="ml-2" aria-hidden="true">↗</span></a>
+              <a href="https://my.sportsrecruits.com/athlete/lingxi_chen" target="_blank" rel="noopener noreferrer" class="inline-flex items-center rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-800 transition hover:border-blue-300 hover:bg-blue-50">SportsRecruits <span class="ml-2" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft sm:p-9">
+            <div class="space-y-10">
+              <div class="timeline-item"><span class="rounded-full bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-800">Grade 6</span><p class="mt-4 text-sm leading-7 text-slate-600">Played for Warriors G12 Bravo and guest played for Warriors G12 Attack. PacNW Winter Classic Champions; WPL League 2nd Place in the fall; played up against G11s in the spring; WA Cup Champions.</p></div>
+              <div class="timeline-item"><span class="rounded-full bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-800">Grade 7</span><p class="mt-4 text-sm leading-7 text-slate-600">Moved up to Warriors G12 Attack after consistent effort and guest played for G12 Bravo. PacNW Winter Classic Finalists and WA Cup Semifinalists, with multiple goals and assists across both teams.</p></div>
+              <div class="timeline-item"><span class="rounded-full bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-800">Grade 8</span><p class="mt-4 text-sm leading-7 text-slate-600">Joined Western Washington Surf GU14 GA Aspire. Earned silver medals at the Celtic Cup, Surf Invitational Cup, and Club América La Copa, with 1 goal and multiple assists across the three weeks. The fall season recently ended with 1 goal and 4–5 assists.</p></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="music-latin" class="py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="mb-12 max-w-3xl">
+          <p class="eyebrow text-xs font-bold uppercase text-blue-700">Music &amp; Latin</p>
+          <h2 class="mt-4 font-serif text-4xl font-semibold tracking-tight sm:text-6xl">Beyond STEM</h2>
+          <p class="mt-6 text-base font-normal leading-8 text-slate-600 sm:text-lg">Outside of STEM and soccer, a lot of my time goes into music and classical Latin. Years of classical piano and vocal performance taught me how to listen closely and work through difficult pieces measure by measure. I bring that same patience to studying Latin—unraveling complex grammar, reading Roman history, and helping peers work through translations as a Latin tutor in 6th grade.</p>
+        </div>
+        <div class="grid gap-6 lg:grid-cols-2">
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft sm:p-8">
+            <div class="flex flex-col gap-4 border-b border-slate-100 pb-6 sm:flex-row sm:items-center sm:justify-between">
+              <div><p class="text-xs font-bold uppercase tracking-[.16em] text-blue-700">Piano</p><h3 class="mt-2 font-serif text-2xl font-semibold">Competition highlights</h3></div>
+              <a href="https://charlestoncompetition.com/performer-lingxi-chen/" target="_blank" rel="noopener noreferrer" class="inline-flex w-fit items-center rounded-full border border-slate-300 px-4 py-2 text-xs font-semibold text-slate-800 hover:bg-slate-50">Competition profile <span class="ml-2" aria-hidden="true">↗</span></a>
+            </div>
+            <div class="mt-7 space-y-5 text-sm leading-7 text-slate-600">
+              <p><strong class="text-slate-900">Chopin Northwest Festival:</strong> Silver Medal (2021); Gold Medal (2022, 2023, 2024)</p>
+              <p><strong class="text-slate-900">Seattle International Piano Festival:</strong> Gold and Distinguished awards across Bach, Classical Viennese, and Virtuoso Artists festivals (2022–2023); Classical Viennese Silver Medal (2024)</p>
+              <p><strong class="text-slate-900">Russian Chamber Music Festival of Seattle:</strong> Gold Medal (2022)</p>
+              <p><strong class="text-slate-900">PAFE:</strong> 1st Place (2022); 2nd Place &amp; Star of the Future Award (2023); 2nd Place (2024)</p>
+            </div>
+          </article>
+          <div class="space-y-6">
+            <article class="rounded-2xl border border-slate-200 bg-blue-50/60 p-6 shadow-soft sm:p-8">
+              <p class="text-xs font-bold uppercase tracking-[.16em] text-blue-700">Singing &amp; Winds</p>
+              <h3 class="mt-3 font-serif text-2xl font-semibold">Current music</h3>
+              <p class="mt-5 text-sm leading-7 text-slate-600">I’m passionate about singing and have participated in competitions. I’m currently singing “Shy” from <cite>Once Upon a Mattress</cite> in singing class, and I have recorded myself singing several songs from <cite>Alien Stage</cite>.</p>
+              <p class="mt-4 text-sm leading-7 text-slate-600">Played clarinet in the school band during Grades 5–6.</p>
+            </article>
+            <article class="rounded-2xl border border-blue-200 bg-blue-50/70 p-6 shadow-soft sm:p-8">
+              <p class="text-xs font-bold uppercase tracking-[.16em] text-blue-700">Classical Latin</p>
+              <h3 class="mt-3 font-serif text-2xl font-semibold">Study &amp; mentorship</h3>
+              <div class="mt-6 space-y-5 text-sm leading-7 text-slate-600">
+                <p><strong class="text-slate-900">Grade 6:</strong> National Latin Exam Maxima Cum Laude with a perfect score; Latin teaching assistant during student hours</p>
+                <p><strong class="text-slate-900">Grade 7:</strong> National Latin Exam Summa Cum Laude (37/40)</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="activities" class="border-y border-slate-200 bg-white py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="max-w-4xl">
+          <p class="eyebrow text-xs font-bold uppercase text-blue-700">Activities</p>
+          <h2 class="mt-4 font-serif text-4xl font-semibold tracking-tight sm:text-5xl">Student Leadership</h2>
+          <p class="mt-6 text-base font-normal leading-8 text-slate-600 sm:text-lg">Outside of classes and competitions, I like building ideas with teammates and helping out around school. In Startup Club, I'm co-developing the pitch and design concept for AquaSentry, an autonomous lake-cleaning and water-monitoring system. I also serve as a Student Ambassador—guiding shadow students and talking with families at open houses—alongside captaining our National Science Bowl team and having tutored classmates in Latin in 6th grade.</p>
+        </div>
+        <div class="mt-10 grid gap-5 md:grid-cols-2">
+          <article class="rounded-2xl border border-slate-200 bg-paper p-6 shadow-soft">
+            <p class="text-xs font-bold uppercase tracking-[.14em] text-blue-700">School Community</p>
+            <h3 class="mt-3 font-serif text-xl font-semibold">Student Ambassador</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">Helped guide shadow students through classes and answered questions from parents during open house events.</p>
+          </article>
+          <article class="rounded-2xl border border-blue-200 bg-blue-50/60 p-6 shadow-soft">
+            <p class="text-xs font-bold uppercase tracking-[.14em] text-blue-700">Startup Club</p>
+            <h3 class="mt-3 font-serif text-xl font-semibold">AquaSentry Pitch</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">Co-developing the concept, market research, and competition pitch for an autonomous lake-cleaning and water-monitoring system.</p>
+          </article>
+          <article class="rounded-2xl border border-blue-200 bg-blue-50/60 p-6 shadow-soft">
+            <p class="text-xs font-bold uppercase tracking-[.14em] text-blue-700">National Science Bowl</p>
+            <h3 class="mt-3 font-serif text-xl font-semibold">Team Captain</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">Leading team practices and coordinating buzzer strategy.</p>
+          </article>
+          <article class="rounded-2xl border border-slate-200 bg-paper p-6 shadow-soft">
+            <p class="text-xs font-bold uppercase tracking-[.14em] text-blue-700">Grade 6</p>
+            <h3 class="mt-3 font-serif text-xl font-semibold">Latin Peer Tutor</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">Helped classmates break down introductory Latin grammar, vocabulary, and translations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="max-w-3xl">
+          <p class="eyebrow text-xs font-bold uppercase text-blue-700">Blog</p>
+          <h2 class="mt-4 font-serif text-4xl font-semibold tracking-tight sm:text-5xl">Notes &amp; updates</h2>
+        </div>
+        <div class="mt-10 min-h-48 rounded-2xl border border-dashed border-slate-300 bg-white/60 p-8 shadow-soft sm:p-10">
+          <p class="text-sm italic text-slate-400">Blog posts will be added here.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="border-t border-slate-200 bg-white py-20 sm:py-24">
+      <div class="mx-auto max-w-3xl px-5 text-center sm:px-8">
+        <p class="eyebrow text-xs font-bold uppercase text-blue-700">Contact</p>
+        <h2 class="mt-4 font-serif text-4xl font-semibold tracking-tight sm:text-5xl">Get in touch</h2>
+        <div class="mt-9 rounded-2xl border border-slate-200 bg-white p-8 shadow-soft sm:p-10">
+          <p class="mx-auto max-w-2xl text-base leading-8 text-slate-600">Thanks for stopping by to explore my academic work, athletic journey, and activities. Feel free to reach out with any questions or comments.</p>
+          <a href="mailto:lindseychen.clx@gmail.com" class="mt-7 inline-flex items-center rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2">lindseychen.clx@gmail.com <span class="ml-2" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-7xl px-5 py-8 text-sm text-slate-500 sm:px-8">Lingxi Chen <span class="text-slate-300">•</span> Personal Portfolio</div>
+  </footer>
+
+  <script>
+    const menuButton = document.getElementById('menu-button');
+    const siteMenu = document.getElementById('site-menu');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const sections = document.querySelectorAll('main section[id]');
+
+    function closeMenu() {
+      siteMenu.classList.add('hidden');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Open navigation menu');
+    }
+
+    menuButton.addEventListener('click', () => {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      siteMenu.classList.toggle('hidden', isOpen);
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Open navigation menu' : 'Close navigation menu');
+    });
+
+    navLinks.forEach(link => link.addEventListener('click', closeMenu));
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
+
+    const sectionObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach(link => link.setAttribute('aria-current', String(link.getAttribute('href') === `#${entry.target.id}`)));
+      });
+    }, { rootMargin: '-30% 0px -60% 0px' });
+
+    sections.forEach(section => sectionObserver.observe(section));
+  </script>
+</body>
+</html>
