@@ -1,0 +1,19 @@
+{
+  "name": "lingxichen-com",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.11.2",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@cellis/site-core": "file:vendor/site-core.tgz"
+  },
+  "devDependencies": {
+    "@cellis/build-tools": "file:vendor/build-tools.tgz"
+  }
+}
