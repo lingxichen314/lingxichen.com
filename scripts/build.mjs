@@ -8,6 +8,7 @@ const dist = path.join(root, "dist");
 await rm(dist, { recursive: true, force: true });
 await mkdir(dist, { recursive: true });
 await cp(path.join(root, "index.html"), path.join(dist, "index.html"));
+await cp(path.join(root, "favicon.ico"), path.join(dist, "favicon.ico"));
 await cp(path.join(root, "assets"), path.join(dist, "assets"), {
   recursive: true,
   filter: (source) => !path.basename(source).startsWith("."),
