@@ -13,4 +13,8 @@ await cp(path.join(root, "assets"), path.join(dist, "assets"), {
   recursive: true,
   filter: (source) => !path.basename(source).startsWith("."),
 });
+await cp(path.join(root, "blog"), path.join(dist, "blog"), {
+  recursive: true,
+  filter: (source) => !path.basename(source).startsWith("."),
+});
 await writeFile(path.join(dist, "robots.txt"), "User-agent: *\nAllow: /\n", "utf8");

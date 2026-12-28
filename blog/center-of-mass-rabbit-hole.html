@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="How a Center-of-Mass Problem Sent Me Down a 4-Hour Rabbit Hole — an essay by Lingxi Chen on F=ma practice, Euler's gamma function, and half-spheres in n dimensions.">
+  <meta name="theme-color" content="#f8fafc">
+  <title>How a Center-of-Mass Problem Sent Me Down a 4-Hour Rabbit Hole — Lingxi Chen</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { ink: '#0f172a', navy: '#1e3a8a', paper: '#f8fafc' },
+          boxShadow: { soft: '0 22px 60px -38px rgba(15, 23, 42, .35)' },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            serif: ['Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      background:
+        radial-gradient(circle at 90% 4%, rgba(59, 130, 246, .08), transparent 28rem),
+        #f8fafc;
+    }
+    ::selection { color: #fff; background: #1e3a8a; }
+    .eyebrow { letter-spacing: .18em; }
+    .nav-link[aria-current="page"] { color: #1e3a8a; background: #eff6ff; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body class="font-sans text-ink antialiased">
+  <a href="#main-content" class="fixed left-4 top-3 z-[70] -translate-y-20 rounded-md bg-slate-900 px-4 py-2 text-sm font-semibold text-white focus:translate-y-0">Skip to content</a>
+
+  <header class="sticky top-0 z-50 border-b border-slate-200/90 bg-paper/95 backdrop-blur-xl">
+    <nav class="mx-auto flex min-h-20 max-w-7xl items-center justify-between gap-5 px-5 py-3 sm:px-8" aria-label="Primary navigation">
+      <a href="../index.html#about" class="shrink-0" aria-label="Lingxi Chen home">
+        <span class="block text-lg font-bold tracking-tight text-slate-900">Lingxi Chen</span>
+        <span class="hidden text-[11px] leading-4 text-slate-500 sm:block">8th Grade STEM Enthusiast · GA Aspire Soccer Midfielder · Creative Writer</span>
+      </a>
+      <button id="menu-button" type="button" class="grid h-10 w-10 shrink-0 place-items-center rounded-lg border border-slate-200 bg-white text-slate-800 xl:hidden" aria-expanded="false" aria-controls="site-menu" aria-label="Open navigation menu">
+        <span aria-hidden="true" class="space-y-1.5"><span class="block h-0.5 w-5 bg-current"></span><span class="block h-0.5 w-5 bg-current"></span><span class="block h-0.5 w-5 bg-current"></span></span>
+      </button>
+      <div id="site-menu" class="absolute left-0 right-0 top-full hidden border-b border-slate-200 bg-white px-5 py-3 shadow-lg xl:static xl:flex xl:items-center xl:gap-1 xl:border-0 xl:bg-transparent xl:p-0 xl:shadow-none">
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="../index.html#about">About</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="../index.html#math">Math</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="../index.html#physics">Physics</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="../index.html#natural-sciences">Natural Sciences</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="../index.html#soccer">Soccer</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="../index.html#music-latin">Music &amp; Latin</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="../index.html#activities">Activities</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="../index.html#blog" aria-current="page">Blog</a>
+        <a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100" href="../index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="py-16 sm:py-24">
+    <article class="mx-auto max-w-3xl px-5 sm:px-8">
+      <a href="../index.html#blog" class="inline-flex items-center gap-2 text-sm font-medium text-slate-500 transition hover:text-navy">
+        <span aria-hidden="true">←</span> Back to Blog
+      </a>
+
+      <header class="mt-8">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-bold uppercase tracking-[.14em] text-blue-800">Physics &amp; Math</span>
+          <span class="text-xs font-medium text-slate-400">3 min read</span>
+        </div>
+        <h1 class="mt-5 font-serif text-4xl font-semibold leading-tight tracking-tight text-slate-900 sm:text-5xl">How a Center-of-Mass Problem Sent Me Down a 4-Hour Rabbit Hole</h1>
+        <p class="mt-5 text-sm font-medium text-slate-500">By Lingxi Chen</p>
+      </header>
+
+      <div class="mt-10 space-y-6 rounded-2xl border border-slate-200 bg-white p-7 text-base leading-8 text-slate-700 shadow-soft sm:p-12 sm:text-[17px] sm:leading-9">
+        <p>Yesterday morning, I sat down at my desk to solve some center-of-mass problems. Four hours later, I hadn’t moved, my brain fully invested in a physics paper about half-spheres in <em>n</em> dimensions. At first, I just wanted to get some extra practice done for the upcoming F=ma competition. As I worked through a few problems, I noticed a pattern: a semicircular disk had a lower center of mass than a semicircular hoop, and a solid hemisphere sat even lower than that. That made me wonder if the same trend kept going in higher dimensions, and whether the center of mass would eventually approach zero as the dimension approached infinity.</p>
+
+        <p>I asked Gemini Notebook to look into higher-dimensional half-spheres, and it pointed me to a paper in the <cite>American Journal of Undergraduate Research</cite> titled “On the Center of Mass of the Half <em>n</em>-Ball.” Excited that there was a whole paper on the exact question I was wondering about, I opened it up and started reading. The paper started with the 2-D and 3-D cases, which felt familiar: slicing shapes into tiny pieces using small angles and integrating, just like the problems I had been solving earlier. But as soon as it moved into higher dimensions, my brain hit a wall. Suddenly I was staring at multiple integration, Fubini’s theorem, and Euler’s gamma function.</p>
+
+        <p>At first, I was frustrated. I had been so excited to read this paper, only to realize that more than half of it sounded like a foreign language. I wanted to stop and save it for later, but I didn’t want such a fun topic to slip away just because of a few gaps in my knowledge. So instead of giving up, I decided to tackle it piece by piece. I reopened the paper, listed every concept I didn’t recognize, and asked Gemini to explain each one using the AP Calculus BC I already knew. I started with Euler’s gamma function, an improper integral that basically extends the idea of a factorial beyond whole numbers. Once that clicked, the derivation for the volume of the half <em>n</em>-ball finally made sense. From there, I moved on to multiple integration and Fubini’s theorem. Seeing multiple integrals as simply slicing a shape one dimension at a time, much like stacking thin cross-sections to find volume in the problems I had solved, made the scary-looking notation finally make sense. With each concept translated into tools I already knew, I worked through the rest of the derivation line by line until I finally confirmed my hypothesis: as the dimension <em>n</em> approaches infinity, the center of mass really does approach zero, because almost all of a high-dimensional sphere’s volume concentrates right near its base. I couldn’t picture a ten-dimensional sphere in my head, yet the math let me see inside it anyway.</p>
+
+        <p>By the time I finally looked up from my desk, I still hadn’t finished my F=ma practice problems, yet I felt more energized about physics and math than ever. Chasing that single question taught me that advanced research isn’t locked behind some secret door. Even when a paper looks like a foreign language at first, breaking it down piece by piece can turn frustration into genuine discovery.</p>
+      </div>
+
+      <div class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-8">
+        <a href="../index.html#blog" class="inline-flex items-center rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-800 transition hover:border-blue-300 hover:bg-blue-50">
+          <span class="mr-2" aria-hidden="true">←</span> Back to Portfolio
+        </a>
+        <a href="mailto:me@lingxichen.com" class="inline-flex items-center rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-800">
+          Say hello <span class="ml-2" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-7xl px-5 py-8 text-sm text-slate-500 sm:px-8">Lingxi Chen <span class="text-slate-300">•</span> Personal Portfolio</div>
+  </footer>
+
+  <script>
+    const menuButton = document.getElementById('menu-button');
+    const siteMenu = document.getElementById('site-menu');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    function closeMenu() {
+      siteMenu.classList.add('hidden');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Open navigation menu');
+    }
+
+    menuButton.addEventListener('click', () => {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      siteMenu.classList.toggle('hidden', isOpen);
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Open navigation menu' : 'Close navigation menu');
+    });
+
+    navLinks.forEach(link => link.addEventListener('click', closeMenu));
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
+  </script>
+</body>
+</html>
