@@ -15,8 +15,8 @@ window.SITE_LANGUAGES = [
 
 window.SITE_TRANSLATIONS = {
   zh: {
-    'page.title.home': '陈灵犀 — 个人主页',
-    'page.title.blog.com': '一道质心题如何让我沉迷研究四小时 — 陈灵犀',
+    'page.title.home': '陈凌溪 — 个人主页',
+    'page.title.blog.com': '一道质心题如何让我沉迷研究四小时 — 陈凌溪',
     'skip': '跳至正文',
 
     'settings.button': '设置',
@@ -31,7 +31,7 @@ window.SITE_TRANSLATIONS = {
     'theme.orange': '橘橙色',
     'theme.lavender': '薰衣草紫',
 
-    'brand.name': '陈灵犀 Lingxi Chen',
+    'brand.name': '陈凌溪 Lingxi Chen',
     'brand.subtitle': '八年级 STEM 爱好者 · GA Aspire 足球中场 · 创意写作者',
     'nav.about': '关于我',
     'nav.math': '数学',
@@ -44,9 +44,9 @@ window.SITE_TRANSLATIONS = {
     'nav.contact': '联系',
 
     'hero.eyebrow': '个人主页',
-    'hero.name': '陈灵犀 Lingxi Chen',
+    'hero.name': '陈凌溪 Lingxi Chen',
     'hero.tagline': '八年级 STEM 爱好者 <span class="text-slate-300">·</span> GA Aspire 足球中场 <span class="text-slate-300">·</span> 创意写作者',
-    'hero.bio': '你好，我是陈灵犀（Lingxi Chen），一名热爱 STEM、竞技体育和音乐的八年级学生。我目前主要专注于数学与物理竞赛，同时在 Western Washington Surf GA Aspire 担任中场球员，但我也热爱探索各种领域的知识。感谢你的来访，欢迎浏览我的个人主页。',
+    'hero.bio': '你好，我是陈凌溪（Lingxi Chen），一名热爱 STEM、竞技体育和音乐的八年级学生。我目前主要专注于数学与物理竞赛，同时在 Western Washington Surf GA Aspire 担任中场球员，但我也热爱探索各种领域的知识。感谢你的来访，欢迎浏览我的个人主页。',
 
     'math.eyebrow': '数学',
     'math.title': '课堂之外的数学',
@@ -171,7 +171,7 @@ window.SITE_TRANSLATIONS = {
     'blog.com.cta': '阅读全文 <span class="ml-1.5 transition group-hover:translate-x-0.5" aria-hidden="true">↗</span>',
     'blog.back': '<span aria-hidden="true">←</span> 返回博客',
     'blog.backPortfolio': '<span class="mr-2" aria-hidden="true">←</span> 返回主页',
-    'blog.byline': '作者：陈灵犀（Lingxi Chen）',
+    'blog.byline': '作者：陈凌溪（Lingxi Chen）',
     'blog.sayHello': '联系我 <span class="ml-2" aria-hidden="true">↗</span>',
     'blog.com.p1': '昨天早上，我坐在书桌前准备刷几道质心题。四个小时过去了，我一步也没离开座位，满脑子都沉浸在一篇关于 <em>n</em> 维半球体的物理论文里。一开始，我只是想为即将到来的 F=ma 竞赛多做一点练习。但在解了几道题后，我注意到一个规律：半圆薄片的质心比半圆环更低，而实心半球的质心甚至更低。这让我忍不住好奇：在更高维度中，这个趋势是否还会继续？当维度趋于无穷大时，质心最终会不会趋近于零？',
     'blog.com.p2': '我让 Gemini Notebook 帮我查找高维半球体的资料，它为我找到了一篇发表在 <cite>American Journal of Undergraduate Research</cite> 上的论文，题目叫《论半 <em>n</em> 维球的质心》（On the Center of Mass of the Half <em>n</em>-Ball）。看到竟然有一整篇论文专门研究我刚刚冒出来的疑问，我兴奋地打开读了起来。论文开头讨论了二维和三维情形，这部分我很熟悉：用微小角度把图形切成细片再积分，和我刚才做的题如出一辙。但一进入高维空间，我的大脑瞬间撞上了墙——眼前突然涌现出多重积分、富比尼定理（Fubini’s theorem）和欧拉伽马函数（Euler’s gamma function）。',
@@ -181,7 +181,7 @@ window.SITE_TRANSLATIONS = {
     'contact.eyebrow': '联系方式',
     'contact.title': '欢迎交流',
     'contact.text': '感谢你抽空浏览我的学习历程、运动经历与课外活动。如果你有任何问题或想法，欢迎随时给我发邮件交流。',
-    'footer.text': '陈灵犀 Lingxi Chen <span class="text-slate-300">•</span> 个人主页'
+    'footer.text': '陈凌溪 Lingxi Chen <span class="text-slate-300">•</span> 个人主页'
   },
 
   la: {
